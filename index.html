@@ -1,48 +1,99 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <title>Pantera Cor-de-Rosa</title>
-    <style>
-        body {
-            background-color: #ff69b4;
-            font-family: Arial, sans-serif;
-            text-align: center;
-            color: white;
-        }
+  <meta charset="UTF-8">
+  <title>Site Pantera cor de Rosa</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #faafe1;
+    }
 
-        h1 {
-            margin-top: 100px;
-            font-size: 50px;
-        }
+    header {
+      height: 500px;
+      overflow: hidden;
+    }
 
-        p {
-            font-size: 20px;
-        }
+    header img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
 
-        button {
-            padding: 10px 20px;
-            font-size: 16px;
-            border: none;
-            border-radius: 10px;
-            cursor: pointer;
-            background-color: white;
-            color: #ff1493;
-        }
+    .container {
+      display: flex;
+      margin: 10px;
+    }
 
-        button:hover {
-            background-color: #ffc0cb;
-        }
-    </style>
+    .menu, .principal, .destaque {
+      padding: 10px;
+      background-color: #facdef;
+      margin: 5px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    }
+
+    .menu {
+      width: 25%;
+    }
+
+    .principal {
+      width: 50%;
+    }
+
+    .destaque {
+      width: 25%;
+      text-align: center;
+    }
+
+    ul {
+      padding-left: 10px;
+    }
+
+    h2 {
+      color: #e68ede;
+    }
+  </style>
 </head>
 <body>
 
-    <h1>🩷 Pantera Cor-de-Rosa 🩷</h1>
-    <p>Meu primeiro site no GitHub!</p>
+  <header>
+    <img src="https://tm.ibxk.com.br//2020/11/19/19201659112004.jpg?ims=1200x675" alt="Pantera Cor-de-Rosa Banner">
+  </header>
 
-    <button onclick="alert('Você clicou no botão! 🐾')">
-        Clique aqui
-    </button>
+  <div class="container">
+    <div class="menu">
+      <h2>Menu</h2>
+      <ul>
+        <li>Início Mágico</li>
+        <li>Nossos Personagens</li>
+        <li>Vilões</li>
+        <li>Cenas Engraçadas</li>
+        <li>Curiosidades</li>
+        <li>Galeria de Fotos</li>
+        <li>Brinquedos</li>
+        <li>Cartão Rosa</li>
+        <li>Downloads</li>
+        <li>Convidados Especiais</li>
+        <li>Sobre</li>
+      </ul>
+    </div>
+
+    <div class="principal">
+      <h2>Bem-vindo ao nosso salvavidas animado!</h2>
+      <p>O desenho Pantera Cor-de-Rosa é uma animação clássica conhecida pelo seu humor silencioso e criativo. A série estreou nos anos 1960 e ficou famosa por seu personagem principal, uma pantera rosa elegante e enigmática, que raramente fala, mas sempre se envolve em situações engraçadas e malucas. Com trilha sonora marcante e histórias curtas e divertidas, o desenho conquistou crianças e adultos ao redor do mundo. Até hoje, a Pantera Cor-de-Rosa é lembrada como um ícone da animação.</p>
+      <img src="https://www.kindpng.com/picc/m/40-405803_png-pantera-rosa-pink-panther-transparent-png.png" width="100%">
+    </div>
+
+    <div class="destaque">
+      <h2>Personagem principal</h2>
+      <img src="https://www.kindpng.com/picc/m/40-405803_png-pantera-rosa-pink-panther-transparent-png.png" width="100">
+      <p>A Pantera Cor-de-Rosa é um personagem clássico da animação criado em 1963. Com seu estilo elegante, jeito brincalhão e silêncio marcante, a pantera conquistou gerações com suas aventuras cheias de humor e criatividade. Ela apareceu pela primeira vez na abertura do filme The Pink Panther, e fez tanto sucesso que ganhou sua própria série animada. Até hoje, é lembrada por suas trapalhadas inteligentes, seu andar único e sua música tema inesquecível.</p>
+      <strong>Pink Panther</strong>
+   
+    </div>
+  </div>
 
 </body>
 </html>
